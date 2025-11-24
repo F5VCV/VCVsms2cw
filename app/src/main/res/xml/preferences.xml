@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <SwitchPreferenceCompat
+        android:key="morse_enabled"
+        android:title="Enable Morse playback"
+        android:defaultValue="true"
+        android:summaryOn="Morse playback enabled"
+        android:summaryOff="Morse playback disabled" />
+
+    <SwitchPreferenceCompat
+        android:key="include_sender"
+        android:title="Include sender"
+        android:defaultValue="true"
+        android:summaryOn="Sender name or number included"
+        android:summaryOff="Sender not included" />
+
+    <!-- WPM: numeric range (example 5..40) -->
+    <SeekBarPreference
+        android:key="wpm"
+        android:title="WPM (words per minute)"
+        android:defaultValue="20"
+        android:summary="%s WPM"
+        app:showSeekBarValue="true"
+        android:min="5"
+        android:max="40"
+        app:seekBarIncrement="1" />
+
+    <!-- Tone frequency: numeric range in Hz (example 200..1200) -->
+    <SeekBarPreference
+        android:key="tone_frequency"
+        android:title="Tone frequency (Hz)"
+        android:defaultValue="600"
+        android:summary="%s Hz"
+        app:showSeekBarValue="true"
+        android:min="200"
+        android:max="1200"
+        app:seekBarIncrement="10" />
+
+    <SeekBarPreference
+        android:key="playback_delay_ms"
+        android:title="Playback delay before Morse"
+        android:defaultValue="2000"
+        app:seekBarIncrement="100"
+        app:showSeekBarValue="true"
+        app:useSimpleSummaryProvider="false"
+        android:min="0"
+        android:max="10000" />
+
+    <!-- Notification access helper -->
+    <Preference
+        android:key="pref_access_notifications"
+        android:title="Access Notifications"
+        android:summary="Tap to grant Notification access for VCVsms2cw" />
+
+</PreferenceScreen>

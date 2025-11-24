@@ -1,3 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">VCVsms2cw</string>
+    <string name="title_activity_settings">Settings</string>
+    <string name="pref_access_notifications_title">Access Notifications</string>
+    <string name="pref_access_notifications_summary_enabled">Notification access granted</string>
+    <string name="pref_access_notifications_summary_disabled">Tap to grant Notification access</string>
+
 </resources>
